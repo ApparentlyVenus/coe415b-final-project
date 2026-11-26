@@ -1,0 +1,41 @@
+{
+  "assignments": [
+    {
+      "course": "COE414",
+      "exam": 1,
+      "slot": 1
+    },
+    {
+      "course": "COE418",
+      "exam": 2,
+      "slot": 1
+    },
+    {
+      "course": "COE423",
+      "exam": 3,
+      "slot": 0
+    },
+    {
+      "course": "COE546",
+      "exam": 4,
+      "slot": 3
+    },
+    {
+      "course": "ELE442",
+      "exam": 5,
+      "slot": 2
+    },
+    {
+      "course": "ELE537",
+      "exam": 6,
+      "slot": 2
+    },
+    {
+      "course": "GNE303",
+      "exam": 7,
+      "slot": 3
+    }
+  ],
+  "slotsUsed": 4,
+  "strategy": "LARGEST_DEGREE_FIRST"
+}

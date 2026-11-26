@@ -1,0 +1,58 @@
+[
+  {
+    "code": "COE324",
+    "name": "Microprocessors - Lab"
+  },
+  {
+    "code": "COE414",
+    "name": "Operating Systems"
+  },
+  {
+    "code": "COE415B",
+    "name": "Computer Programming II Lab"
+  },
+  {
+    "code": "COE418",
+    "name": "Database Systems"
+  },
+  {
+    "code": "COE423",
+    "name": "Computer Architecture"
+  },
+  {
+    "code": "COE493",
+    "name": "Professionalism in Engineering"
+  },
+  {
+    "code": "COE546",
+    "name": "Machine Learning"
+  },
+  {
+    "code": "ELE442",
+    "name": "Control Systems"
+  },
+  {
+    "code": "ELE443",
+    "name": "Control Systems Lab"
+  },
+  {
+    "code": "ELE537",
+    "name": "Communication Systems"
+  },
+  {
+    "code": "GNE301",
+    "name": "Professional Communication"
+  },
+  {
+    "code": "GNE303",
+    "name": "Engineering Ethics"
+  },
+  {
+    "code": "LAS498H",
+    "name": "Professional Portfolio"
+  },
+  {
+    "code": "VIP301",
+    "name": "Vertically Integrated Projects"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "course": "COE324",
+    "student": 1
+  },
+  {
+    "course": "COE414",
+    "student": 1
+  },
+  {
+    "course": "COE415B",
+    "student": 1
+  },
+  {
+    "course": "COE423",
+    "student": 1
+  },
+  {
+    "course": "COE493",
+    "student": 1
+  },
+  {
+    "course": "ELE442",
+    "student": 1
+  },
+  {
+    "course": "ELE443",
+    "student": 1
+  },
+  {
+    "course": "LAS498H",
+    "student": 1
+  },
+  {
+    "course": "COE324",
+    "student": 2
+  },
+  {
+    "course": "COE415B",
+    "student": 2
+  },
+  {
+    "course": "COE418",
+    "student": 2
+  },
+  {
+    "course": "COE423",
+    "student": 2
+  },
+  {
+    "course": "COE493",
+    "student": 2
+  },
+  {
+    "course": "COE546",
+    "student": 2
+  },
+  {
+    "course": "ELE442",
+    "student": 2
+  },
+  {
+    "course": "GNE301",
+    "student": 2
+  },
+  {
+    "course": "VIP301",
+    "student": 2
+  },
+  {
+    "course": "COE324",
+    "student": 3
+  },
+  {
+    "course": "COE414",
+    "student": 3
+  },
+  {
+    "course": "COE415B",
+    "student": 3
+  },
+  {
+    "course": "COE423",
+    "student": 3
+  },
+  {
+    "course": "COE493",
+    "student": 3
+  },
+  {
+    "course": "ELE537",
+    "student": 3
+  },
+  {
+    "course": "GNE301",
+    "student": 3
+  },
+  {
+    "course": "GNE303",
+    "student": 3
+  }
+]

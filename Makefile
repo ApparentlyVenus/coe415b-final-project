@@ -1,12 +1,12 @@
 NAME     = exams
 CXX      = c++
-CXXFLAGS = -Wall -Wextra -Werror -std=c++17 -Iincludes -MMD -MP
+CXXFLAGS = -Wall -Wextra -Werror -std=c++17 -Iincludes -isystem third_party -MMD -MP
 
 SRC_DIR  = src
 OBJ_DIR  = obj
 
-SRC      = main.cpp Student.cpp Course.cpp Exam.cpp Graph.cpp \
-           University.cpp Scheduler.cpp Storage.cpp utils.cpp
+SRC      = main.cpp student.cpp course.cpp exam.cpp graph.cpp \
+           university.cpp scheduler.cpp storage.cpp console.cpp
 OBJ      = $(addprefix $(OBJ_DIR)/, $(SRC:.cpp=.o))
 DEP      = $(OBJ:.o=.d)
 
@@ -21,6 +21,12 @@ $(OBJ_DIR)/%.o: $(SRC_DIR)/%.cpp | $(OBJ_DIR)
 $(OBJ_DIR):
 	mkdir -p $(OBJ_DIR)
 
+format:
+	clang-format -i includes/*.h $(addprefix $(SRC_DIR)/, $(SRC))
+
+lint:
+	clang-tidy $(addprefix $(SRC_DIR)/, $(SRC)) -- -std=c++17 -Iincludes -isystem third_party
+
 clean:
 	rm -rf $(OBJ_DIR)
 
@@ -31,4 +37,4 @@ re: fclean all
 
 -include $(DEP)
 
-.PHONY: all clean fclean re
+.PHONY: all format lint clean fclean re
